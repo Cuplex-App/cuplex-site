@@ -168,6 +168,7 @@ def build():
                 "body_class": f"page-{page}",
                 "main": r.fill(lang, body, root),
                 "footer": r.fill(lang, s["footer"]),
+                "legal_line": r.fill(lang, s["legal_line"]),
                 "trademarks": html.escape(s["trademarks"]),
             }
             text = layout

@@ -11,6 +11,7 @@
     "draft_title": "Bozza.",
     "draft_text": "Questo testo è in preparazione e non è ancora valido: le parti evidenziate sono da completare e il testo va verificato da un consulente legale prima della pubblicazione su App Store.",
     "footer": "<ul><li><a href=\"privacy.html\">Informativa sulla privacy</a></li><li><a href=\"terms.html\">Termini di servizio</a></li><li><a href=\"support.html\">Supporto e contatti</a></li></ul><p>Cuplex è in fase di test su iPhone. Questo sito non usa cookie, non traccia le visite e non carica risorse da altri siti.</p>",
+    "legal_line": "{{controller}} · {{controller_address}} · P.IVA {{vat_number}} · {{mailto:support_email}}",
     "trademarks": "Apple, iPhone, iCloud, Apple Salute, Face ID, Siri e TestFlight sono marchi di Apple Inc. Cuplex non è affiliata ad Apple.",
     "pages": {
       "index": {
@@ -37,6 +38,7 @@
     "placeholders": {
       "controller": "TITOLARE: nome e cognome o ragione sociale",
       "controller_address": "INDIRIZZO del titolare",
+      "vat_number": "PARTITA IVA del titolare",
       "privacy_email": "EMAIL per la privacy",
       "support_email": "EMAIL di supporto",
       "tester_email": "EMAIL o modulo per candidarsi come tester",
@@ -58,6 +60,7 @@
     "draft_title": "Draft.",
     "draft_text": "This text is being prepared and is not yet in force: the highlighted parts are still to be completed, and the text must be reviewed by a legal adviser before publication on the App Store.",
     "footer": "<ul><li><a href=\"privacy.html\">Privacy policy</a></li><li><a href=\"terms.html\">Terms of service</a></li><li><a href=\"support.html\">Support and contact</a></li></ul><p>Cuplex is being tested on iPhone. This site uses no cookies, does not track visits and loads nothing from other sites.</p>",
+    "legal_line": "{{controller}} · {{controller_address}} · VAT no. {{vat_number}} · {{mailto:support_email}}",
     "trademarks": "Apple, iPhone, iCloud, Apple Health, Face ID, Siri and TestFlight are trademarks of Apple Inc. Cuplex is not affiliated with Apple.",
     "pages": {
       "index": {
@@ -84,6 +87,7 @@
     "placeholders": {
       "controller": "CONTROLLER: full name or company name",
       "controller_address": "CONTROLLER'S ADDRESS",
+      "vat_number": "CONTROLLER'S VAT NUMBER",
       "privacy_email": "PRIVACY EMAIL",
       "support_email": "SUPPORT EMAIL",
       "tester_email": "EMAIL or form to apply as a tester",
@@ -105,6 +109,7 @@
     "draft_title": "Brouillon.",
     "draft_text": "Ce texte est en préparation et n'est pas encore en vigueur : les parties surlignées restent à compléter et le texte doit être vérifié par un conseiller juridique avant la publication sur l'App Store.",
     "footer": "<ul><li><a href=\"privacy.html\">Politique de confidentialité</a></li><li><a href=\"terms.html\">Conditions d'utilisation</a></li><li><a href=\"support.html\">Assistance et contact</a></li></ul><p>Cuplex est en phase de test sur iPhone. Ce site n'utilise pas de cookies, ne suit pas les visites et ne charge rien depuis d'autres sites.</p>",
+    "legal_line": "{{controller}} · {{controller_address}} · N° de TVA {{vat_number}} · {{mailto:support_email}}",
     "trademarks": "Apple, iPhone, iCloud, Apple Santé, Face ID, Siri et TestFlight sont des marques d'Apple Inc. Cuplex n'est pas affiliée à Apple.",
     "pages": {
       "index": {
@@ -131,6 +136,7 @@
     "placeholders": {
       "controller": "RESPONSABLE DU TRAITEMENT : nom ou raison sociale",
       "controller_address": "ADRESSE du responsable",
+      "vat_number": "NUMÉRO DE TVA du responsable",
       "privacy_email": "E-MAIL pour la confidentialité",
       "support_email": "E-MAIL d'assistance",
       "tester_email": "E-MAIL ou formulaire pour devenir testeur",
@@ -152,6 +158,7 @@
     "draft_title": "Borrador.",
     "draft_text": "Este texto está en preparación y todavía no es válido: las partes resaltadas están por completar y el texto debe revisarlo un asesor legal antes de publicarlo en el App Store.",
     "footer": "<ul><li><a href=\"privacy.html\">Política de privacidad</a></li><li><a href=\"terms.html\">Términos del servicio</a></li><li><a href=\"support.html\">Soporte y contacto</a></li></ul><p>Cuplex está en fase de pruebas en iPhone. Este sitio no usa cookies, no rastrea las visitas y no carga nada de otros sitios.</p>",
+    "legal_line": "{{controller}} · {{controller_address}} · NIF-IVA {{vat_number}} · {{mailto:support_email}}",
     "trademarks": "Apple, iPhone, iCloud, Apple Salud, Face ID, Siri y TestFlight son marcas de Apple Inc. Cuplex no está afiliada a Apple.",
     "pages": {
       "index": {
@@ -178,6 +185,7 @@
     "placeholders": {
       "controller": "RESPONSABLE DEL TRATAMIENTO: nombre o razón social",
       "controller_address": "DIRECCIÓN del responsable",
+      "vat_number": "NIF-IVA del responsable",
       "privacy_email": "CORREO para privacidad",
       "support_email": "CORREO de soporte",
       "tester_email": "CORREO o formulario para ser tester",
