@@ -58,7 +58,7 @@ pubblica il sito. Il workflow gira su Linux e dura pochi secondi.
 
 ## Aggiornare i contenuti
 
-- Una funzione nuova dell'app va nella home di tutte e quattro le lingue, descritta come in `docs/` di godex-ios:
+- Una funzione nuova dell'app va nella home di tutte e quattro le lingue, descritta come in `docs/` di cuplex-ios:
   niente funzioni che l'app non ha.
 - Un cambio nei dati trattati dall'app (nuovi campi, servizi, permessi) va nell'informativa di tutte le lingue,
   aggiornando `last_updated` in `site.json`.
@@ -67,5 +67,5 @@ pubblica il sito. Il workflow gira su Linux e dura pochi secondi.
 
 ## Regole
 
-Come godex-ios: branch da `main` e pull request con merge squash; commit in inglese
+Come cuplex-ios: branch da `main` e pull request con merge squash; commit in inglese
 `tipo(ambito): gitmoji descrizione` (ambiti `site`, `legal`, `ci`).

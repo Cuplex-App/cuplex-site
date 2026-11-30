@@ -1,15 +1,16 @@
 {
   "draft": false,
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "values": {
-    "controller": "Fabiano Roberto",
-    "controller_address": "Contrada Mastrella 9, 97013 Comiso (RG), Italia",
+    "controller": "KamarinaWeb di Lupo Domenico",
+    "controller_address": "Via Vittorio Veneto 32, 97017 Santa Croce Camerina (RG), Italia",
+    "vat_number": "01487460881",
     "privacy_email": "hello@cuplex.app",
     "support_email": "hello@cuplex.app",
     "tester_email": "hello@cuplex.app",
     "testflight_url": "https://testflight.apple.com/join/Jm383TG5",
     "governing_law": "legge italiana",
-    "court": "foro di Comiso",
+    "court": "foro di Ragusa",
     "base_url": "https://cuplex.app",
     "domain": "cuplex.app"
   }
