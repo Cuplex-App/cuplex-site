@@ -46,7 +46,9 @@
       "governing_law": "LEGGE APPLICABILE",
       "court": "FORO COMPETENTE"
     },
-    "nav_plus": "Plus"
+    "nav_plus": "Plus",
+    "social_label": "Social",
+    "social_on": "Cuplex su {name}"
   },
   "en": {
     "language_name": "English",
@@ -95,7 +97,9 @@
       "governing_law": "GOVERNING LAW",
       "court": "COMPETENT COURT"
     },
-    "nav_plus": "Plus"
+    "nav_plus": "Plus",
+    "social_label": "Social media",
+    "social_on": "Cuplex on {name}"
   },
   "fr": {
     "language_name": "Français",
@@ -144,7 +148,9 @@
       "governing_law": "LOI APPLICABLE",
       "court": "TRIBUNAL COMPÉTENT"
     },
-    "nav_plus": "Plus"
+    "nav_plus": "Plus",
+    "social_label": "Réseaux sociaux",
+    "social_on": "Cuplex sur {name}"
   },
   "es": {
     "language_name": "Español",
@@ -193,6 +199,8 @@
       "governing_law": "LEY APLICABLE",
       "court": "TRIBUNAL COMPETENTE"
     },
-    "nav_plus": "Plus"
+    "nav_plus": "Plus",
+    "social_label": "Redes sociales",
+    "social_on": "Cuplex en {name}"
   }
 }
