@@ -132,6 +132,100 @@ def alternates(page, base_url):
     return "\n  ".join(out)
 
 
+OG_LOCALES = {"it": "it_IT", "en": "en_US", "fr": "fr_FR", "es": "es_ES"}
+OG_IMAGE = "assets/img/og-image.png"  # 1200x630
+BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
+        "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "CCBot"]
+
+
+def page_url(base, lang, page):
+    folder = "" if lang == LANGS[0] else f"{lang}/"
+    return f"{base}{folder}{'' if page == 'index' else page + '.html'}"
+
+
+def seo_head(lang, page, meta, strings, base):
+    """Canonical, Open Graph, Twitter Card e (solo in home) dati strutturati."""
+    if not base:
+        return ""
+    e = lambda v: html.escape(v, quote=True)
+    url = page_url(base, lang, page)
+    out = [
+        f'<link rel="canonical" href="{url}">',
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="Cuplex">',
+        f'<meta property="og:title" content="{e(meta["title"])}">',
+        f'<meta property="og:description" content="{e(meta["description"])}">',
+        f'<meta property="og:url" content="{url}">',
+        f'<meta property="og:image" content="{base}{OG_IMAGE}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image:alt" content="{e(strings[lang]["og_image_alt"])}">',
+        f'<meta property="og:locale" content="{OG_LOCALES[lang]}">',
+    ]
+    out += [f'<meta property="og:locale:alternate" content="{OG_LOCALES[l]}">' for l in LANGS if l != lang]
+    out += [
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{e(meta["title"])}">',
+        f'<meta name="twitter:description" content="{e(meta["description"])}">',
+        f'<meta name="twitter:image" content="{base}{OG_IMAGE}">',
+    ]
+    if page == "index":
+        graph = [
+            {"@type": "Organization", "@id": f"{base}#organization", "name": "Cuplex",
+             "legalName": "KamarinaWeb di Lupo Domenico", "url": base, "logo": f"{base}assets/img/icon-512.png",
+             "email": "hello@cuplex.app", "sameAs": [s[2] for s in SOCIAL]},
+            {"@type": "WebSite", "@id": f"{base}#website", "name": "Cuplex", "url": base,
+             "inLanguage": LANGS, "publisher": {"@id": f"{base}#organization"}},
+            {"@type": "MobileApplication", "@id": f"{url}#app", "name": "Cuplex",
+             "description": meta["description"], "url": url, "inLanguage": lang,
+             "operatingSystem": "iOS 18", "applicationCategory": "HealthApplication",
+             "image": f"{base}{OG_IMAGE}", "publisher": {"@id": f"{base}#organization"},
+             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
+        ]
+        data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+        out.append(f'<script type="application/ld+json">{data.replace("</", "<\\/")}</script>')
+    return "\n  ".join(out)
+
+
+def robots_txt(base):
+    lines = ["# Cuplex: il sito e' pubblico, i crawler dei motori di ricerca e degli assistenti AI sono i benvenuti.",
+             "User-agent: *", "Allow: /", ""]
+    for bot in BOTS:
+        lines += [f"User-agent: {bot}", "Allow: /", ""]
+    lines.append(f"Sitemap: {base}sitemap.xml")
+    return "\n".join(lines) + "\n"
+
+
+def sitemap_xml(base):
+    rows = ['<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for page in PAGES:
+        for lang in LANGS:
+            rows.append("  <url>")
+            rows.append(f"    <loc>{page_url(base, lang, page)}</loc>")
+            for l in LANGS:
+                rows.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{page_url(base, l, page)}"/>')
+            rows.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url(base, LANGS[0], page)}"/>')
+            rows.append("  </url>")
+    rows.append("</urlset>")
+    return "\n".join(rows) + "\n"
+
+
+def llms_txt(base, strings):
+    """Riassunto per gli assistenti AI (https://llmstxt.org): link alle pagine in tutte le lingue."""
+    out = ["# Cuplex", "",
+           "> Cuplex is a private diary for couples on iPhone (iOS 18+): shared moments, private ratings revealed together, "
+           "a couple's game, a shared cycle calendar and Apple Health. No servers of our own, no tracking, adults only.", "",
+           "Available in Italian, English, French and Spanish. Contact: hello@cuplex.app.", ""]
+    for lang in LANGS:
+        out += [f"## {strings[lang]['language_name']}", ""]
+        for page in PAGES:
+            m = strings[lang]["pages"][page]
+            out.append(f"- [{m['title']}]({page_url(base, lang, page)}): {m['description']}")
+        out.append("")
+    return "\n".join(out)
+
+
 def check_links(path, text):
     """Controlla che i link interni (relativi, .html o cartelle) puntino a file generati."""
     missing = []
@@ -159,6 +253,13 @@ def build():
     if site["values"].get("domain"):
         (OUT / "CNAME").write_text(site["values"]["domain"] + "\n")
 
+    base = (site["values"].get("base_url") or "").rstrip("/")
+    base = base + "/" if base else ""
+    if base:
+        (OUT / "robots.txt").write_text(robots_txt(base), encoding="utf-8")
+        (OUT / "sitemap.xml").write_text(sitemap_xml(base), encoding="utf-8")
+        (OUT / "llms.txt").write_text(llms_txt(base, strings), encoding="utf-8")
+
     written = []
     for lang in LANGS:
         s = strings[lang]
@@ -182,6 +283,7 @@ def build():
                 "nav": nav(lang, page, s),
                 "langs": lang_switch(lang, page, strings),
                 "alternates": alternates(page, site["values"].get("base_url")),
+                "seo": seo_head(lang, page, meta, strings, base),
                 "draft": draft,
                 "body_class": f"page-{page}",
                 "main": r.fill(lang, body, root),

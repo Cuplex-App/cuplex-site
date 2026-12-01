@@ -30,6 +30,7 @@ compilare.
 | `assets/css/site.css` | Stile scuro (oro #E2BC6E, rosa #E2738F), come `DesignSystem/Theme.swift` dell'app |
 | `assets/img/` | Logo (`cuplex-lockup.svg` nell'intestazione, `logo.svg` il simbolo), favicon e icone, schermate dell'app (con dati di esempio, nessun dato reale) |
 | `assets/site.webmanifest` | Manifest con le icone 192 e 512 |
+| `assets/img/og-image.png` | Immagine 1200×630 per le anteprime social (Open Graph) |
 | `site.json` | Titolare, email, link di TestFlight, dominio; `draft` |
 | `.github/workflows/pages.yml` | Genera e pubblica su Pages a ogni push su `main`; sulle PR controlla solo la generazione |
 
@@ -50,6 +51,15 @@ mano vanno tolti dai testi.
 
 Quando si sceglie il dominio: `domain` in `site.json` (crea il file `CNAME`) e `base_url` (per i link tra le
 lingue nei motori di ricerca), poi il dominio in Settings → Pages.
+
+## Motori di ricerca e assistenti AI
+
+`build.py` genera da solo, a partire da `base_url` di `site.json`: `robots.txt` (consente tutti i crawler, anche
+GPTBot, ClaudeBot, PerplexityBot e Google-Extended, e indica la sitemap), `sitemap.xml` (con `hreflang` per le
+quattro lingue), `llms.txt` (riassunto per gli assistenti AI) e, in ogni pagina, `canonical`, `hreflang`, Open Graph,
+Twitter Card e, nella home, dati strutturati JSON-LD (Organization, WebSite, MobileApplication). Una pagina nuova va
+aggiunta a `PAGES` in `build.py` e a `strings.json`. Quando l'app sarà sull'App Store, aggiungere il link
+all'app nei dati strutturati (`downloadUrl`).
 
 ## Pubblicazione
 

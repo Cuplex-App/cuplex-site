@@ -48,7 +48,8 @@
     },
     "nav_plus": "Plus",
     "social_label": "Social",
-    "social_on": "Cuplex su {name}"
+    "social_on": "Cuplex su {name}",
+    "og_image_alt": "Cuplex, il diario di coppia per iPhone: il logo su sfondo scuro."
   },
   "en": {
     "language_name": "English",
@@ -99,7 +100,8 @@
     },
     "nav_plus": "Plus",
     "social_label": "Social media",
-    "social_on": "Cuplex on {name}"
+    "social_on": "Cuplex on {name}",
+    "og_image_alt": "Cuplex, the couple's diary for iPhone: the logo on a dark background."
   },
   "fr": {
     "language_name": "Français",
@@ -150,7 +152,8 @@
     },
     "nav_plus": "Plus",
     "social_label": "Réseaux sociaux",
-    "social_on": "Cuplex sur {name}"
+    "social_on": "Cuplex sur {name}",
+    "og_image_alt": "Cuplex, le journal de couple pour iPhone : le logo sur fond sombre."
   },
   "es": {
     "language_name": "Español",
@@ -201,6 +204,7 @@
     },
     "nav_plus": "Plus",
     "social_label": "Redes sociales",
-    "social_on": "Cuplex en {name}"
+    "social_on": "Cuplex en {name}",
+    "og_image_alt": "Cuplex, el diario de pareja para iPhone: el logotipo sobre fondo oscuro."
   }
 }
