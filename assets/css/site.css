@@ -163,6 +163,10 @@ mark.todo {
 .site-footer ul { list-style: none; padding: 0; margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .site-footer a { color: var(--text-2); }
 .site-footer a:hover { color: var(--text); }
+.site-footer .social ul { margin: 0 0 16px; gap: 8px; }
+.site-footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--stroke); border-radius: 50%; }
+.site-footer .social a:hover { border-color: var(--gold); color: var(--gold); }
+.site-footer .social a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .small { font-size: 0.82rem; opacity: 0.85; }
 
 @media (max-width: 599px) {
