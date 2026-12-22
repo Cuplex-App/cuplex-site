@@ -214,8 +214,8 @@ def sitemap_xml(base):
 def llms_txt(base, strings):
     """Riassunto per gli assistenti AI (https://llmstxt.org): link alle pagine in tutte le lingue."""
     out = ["# Cuplex", "",
-           "> Cuplex is a private diary for couples on iPhone (iOS 18+): shared moments, private ratings revealed together, "
-           "a couple's game, a shared cycle calendar and Apple Health. No servers of our own, no tracking, adults only.", "",
+           "> Cuplex is a private wellbeing diary for iPhone (iOS 18+) with a cycle calendar and a list of ideas for couples. "
+           "The diary is never shared. No servers of our own, no tracking, adults only.", "",
            "Available in Italian, English, French and Spanish. Contact: hello@cuplex.app.", ""]
     for lang in LANGS:
         out += [f"## {strings[lang]['language_name']}", ""]
