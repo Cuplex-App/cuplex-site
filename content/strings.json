@@ -15,8 +15,8 @@
     "trademarks": "Apple, iPhone, iCloud, Apple Salute, Face ID, Siri e TestFlight sono marchi di Apple Inc. Cuplex non è affiliata ad Apple.",
     "pages": {
       "index": {
-        "title": "Cuplex – il diario di coppia, privato e cifrato",
-        "description": "Cuplex è il diario di coppia per iPhone: momenti, voti privati che si svelano insieme, gioco di coppia, ciclo condiviso e Apple Salute. Senza server nostri e senza tracciamento."
+        "title": "Cuplex – il tuo diario, privato e cifrato",
+        "description": "Cuplex è un diario di benessere privato per iPhone, con calendario del ciclo e lista di idee per la coppia. Senza server nostri e senza tracciamento."
       },
       "privacy": {
         "title": "Informativa sulla privacy – Cuplex",
@@ -49,7 +49,7 @@
     "nav_plus": "Plus",
     "social_label": "Social",
     "social_on": "Cuplex su {name}",
-    "og_image_alt": "Cuplex, il diario di coppia per iPhone: il logo su sfondo scuro."
+    "og_image_alt": "Cuplex: il logo su sfondo scuro."
   },
   "en": {
     "language_name": "English",
@@ -67,8 +67,8 @@
     "trademarks": "Apple, iPhone, iCloud, Apple Health, Face ID, Siri and TestFlight are trademarks of Apple Inc. Cuplex is not affiliated with Apple.",
     "pages": {
       "index": {
-        "title": "Cuplex – the couple's diary, private and encrypted",
-        "description": "Cuplex is the couple's diary for iPhone: moments, private ratings revealed together, a couple's game, a shared cycle and Apple Health. No servers of our own, no tracking."
+        "title": "Cuplex – your diary, private and encrypted",
+        "description": "Cuplex is a private wellbeing diary for iPhone, with a cycle calendar and a list of ideas for couples. No servers of our own, no tracking."
       },
       "privacy": {
         "title": "Privacy policy – Cuplex",
@@ -101,7 +101,7 @@
     "nav_plus": "Plus",
     "social_label": "Social media",
     "social_on": "Cuplex on {name}",
-    "og_image_alt": "Cuplex, the couple's diary for iPhone: the logo on a dark background."
+    "og_image_alt": "Cuplex: the logo on a dark background."
   },
   "fr": {
     "language_name": "Français",
@@ -119,8 +119,8 @@
     "trademarks": "Apple, iPhone, iCloud, Apple Santé, Face ID, Siri et TestFlight sont des marques d'Apple Inc. Cuplex n'est pas affiliée à Apple.",
     "pages": {
       "index": {
-        "title": "Cuplex – le journal du couple, privé et chiffré",
-        "description": "Cuplex est le journal du couple pour iPhone : moments, notes privées révélées ensemble, jeu de couple, cycle partagé et Apple Santé. Sans serveurs à nous, sans pistage."
+        "title": "Cuplex – ton journal, privé et chiffré",
+        "description": "Cuplex est un journal de bien-être privé pour iPhone, avec calendrier du cycle et liste d'idées pour le couple. Sans serveurs à nous, sans pistage."
       },
       "privacy": {
         "title": "Politique de confidentialité – Cuplex",
@@ -153,7 +153,7 @@
     "nav_plus": "Plus",
     "social_label": "Réseaux sociaux",
     "social_on": "Cuplex sur {name}",
-    "og_image_alt": "Cuplex, le journal de couple pour iPhone : le logo sur fond sombre."
+    "og_image_alt": "Cuplex : le logo sur fond sombre."
   },
   "es": {
     "language_name": "Español",
@@ -171,8 +171,8 @@
     "trademarks": "Apple, iPhone, iCloud, Apple Salud, Face ID, Siri y TestFlight son marcas de Apple Inc. Cuplex no está afiliada a Apple.",
     "pages": {
       "index": {
-        "title": "Cuplex – el diario de pareja, privado y cifrado",
-        "description": "Cuplex es el diario de pareja para iPhone: momentos, votos privados que se revelan juntos, juego de pareja, ciclo compartido y Apple Salud. Sin servidores propios y sin rastreo."
+        "title": "Cuplex – tu diario, privado y cifrado",
+        "description": "Cuplex es un diario de bienestar privado para iPhone, con calendario del ciclo y lista de ideas para la pareja. Sin servidores propios y sin rastreo."
       },
       "privacy": {
         "title": "Política de privacidad – Cuplex",
@@ -205,6 +205,6 @@
     "nav_plus": "Plus",
     "social_label": "Redes sociales",
     "social_on": "Cuplex en {name}",
-    "og_image_alt": "Cuplex, el diario de pareja para iPhone: el logotipo sobre fondo oscuro."
+    "og_image_alt": "Cuplex: el logotipo sobre fondo oscuro."
   }
 }

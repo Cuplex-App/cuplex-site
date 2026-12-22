@@ -28,7 +28,7 @@ compilare.
 | `content/strings.json` | Testi comuni per lingua: menu, piè di pagina, titoli e descrizioni, nomi dei segnaposto |
 | `templates/layout.html` | Layout comune (intestazione, menu, lingue, piè di pagina) |
 | `assets/css/site.css` | Stile scuro (oro #E2BC6E, rosa #E2738F), come `DesignSystem/Theme.swift` dell'app |
-| `assets/img/` | Logo (`cuplex-lockup.svg` nell'intestazione, `logo.svg` il simbolo), favicon e icone, schermate dell'app (con dati di esempio, nessun dato reale) |
+| `assets/img/` | Logo (`cuplex-lockup.svg` nell'intestazione, `logo.svg` il simbolo), favicon e icone, (le schermate dell'app vanno rifatte dalla build 35, con dati di esempio) |
 | `assets/site.webmanifest` | Manifest con le icone 192 e 512 |
 | `assets/img/og-image.png` | Immagine 1200×630 per le anteprime social (Open Graph) |
 | `site.json` | Titolare, email, link di TestFlight, dominio; `draft` |
